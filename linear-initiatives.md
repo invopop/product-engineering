@@ -1,6 +1,8 @@
 # Linear initiatives
 
-An initiative in [Linear](linear.md) is a top-level functional area of the Invopop platform, and it holds all the work on that area.
+An initiative in [Linear](linear.md) is a top-level functional area of the Invopop platform.
+
+It is the top level of the [change lineage](change-lineage.md), and holds all the work on its area, organised in [projects](linear-projects.md).
 
 ## What qualifies as an initiative
 

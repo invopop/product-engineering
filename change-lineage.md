@@ -22,4 +22,4 @@ How far an orphan's lineage goes depends on its size. A minor change may be just
 
 ---
 
-[←&ensp;Previous: Context over rules](context-over-rules.md)&ensp;|&ensp;[Next: Work in progress&ensp;→](work-in-progress.md)
+[←&ensp;Previous: Context over rules](context-over-rules.md)&ensp;|&ensp;[Next: Observable behaviour&ensp;→](observable-behaviour.md)

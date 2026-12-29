@@ -16,4 +16,4 @@ The [description](github-pull-requests.md#description) of a pull request states 
 
 ---
 
-[←&ensp;Previous: Work in progress](work-in-progress.md)&ensp;|&ensp;[Next: Customer interest&ensp;→](customer-interest.md)
+[←&ensp;Previous: Change lineage](change-lineage.md)&ensp;|&ensp;[Next: Path to production&ensp;→](path-to-production.md)

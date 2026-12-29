@@ -1,6 +1,8 @@
 # Linear issues
 
-An issue in [Linear](linear.md) is a unit of work that delivers one change to the product. It can ship on its own, whether it is one step of a larger [project](linear-projects.md) or a minor change in a [small batch project](linear-small-batch-projects.md). Each issue is implemented by one or several [pull requests](github-pull-requests.md) and traces back to its project and [initiative](linear-initiatives.md), which keeps the [change lineage](change-lineage.md) intact.
+An issue in [Linear](linear.md) is a unit of work that delivers one change to the product. It can ship on its own, whether it is one step of a larger [project](linear-projects.md) or a minor change in a [small batch project](linear-small-batch-projects.md).
+
+Each issue is implemented by one or several [pull requests](github-pull-requests.md) and traces back to its project and [initiative](linear-initiatives.md), which keeps the [change lineage](change-lineage.md) intact.
 
 ## Scope
 
@@ -10,7 +12,7 @@ We don't fix how large an issue should be or how a project's work divides into i
 
 ## Description
 
-The description says what the change covers and, in a project with several issues, which part of the project it delivers. A [pull request](github-pull-requests.md#description) summarises the issue rather than repeating it, so the detail lives here.
+The description says what the change covers and, in a project with several issues, which part of the project it delivers.
 
 ## Issues from customer support
 

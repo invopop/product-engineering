@@ -64,7 +64,7 @@ One commit per ingest or lint pass. Reviewers diff against `HEAD`, so start each
 ## Page conventions
 
 - File: `<slug>.md`, in the root. Slug is the concept name in lowercase kebab-case: `linear-projects.md`, not `how-we-use-linear-projects.md`. Sibling concepts share a prefix: `linear.md`, `linear-projects.md`, `linear-initiatives.md`.
-- Line 1: `# Title`. Then a blank line, then a one-paragraph lede that defines the concept and says why it matters. Its first sentence must stand alone.
+- Line 1: `# Title`. Then a blank line, then a lede that defines the concept and says why it matters, in one paragraph. Its first sentence must stand alone. On the page of a level of the change lineage, a second paragraph says how it relates to the other levels.
 - Body in `##` sections. Avoid going deeper than `###`.
 - Links are relative: `[Projects](linear-projects.md)`. Link text is the concept name, not "here" or "this page".
 - End with `## Related` only for relevant pages not already linked in the body.

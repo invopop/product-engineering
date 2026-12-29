@@ -1,6 +1,8 @@
 # Small batch projects
 
-A small batch project is the one [project](linear-projects.md) in a [Linear](linear.md) [initiative](linear-initiatives.md) that holds the changes too small to earn a project of their own: bug fixes, performance improvements, minor changes in behaviour. It exists for traceability: we want a minor change to trace back to an initiative like any other ([change lineage](change-lineage.md)), and without the small batch project it would be orphaned.
+A small batch project is the one [project](linear-projects.md) in a [Linear](linear.md) [initiative](linear-initiatives.md) that holds the changes too small to earn a project of their own: bug fixes, performance improvements, minor changes in behaviour.
+
+It exists for traceability: we want a minor change to trace back to an initiative like any other ([change lineage](change-lineage.md)), and without the small batch project it would be orphaned.
 
 ## When we create it
 

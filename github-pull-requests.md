@@ -1,6 +1,8 @@
 # Pull requests
 
-A pull request in [GitHub](github.md) implements a [Linear issue](linear-issues.md), in full or in part. It is the level of the [change lineage](change-lineage.md) that a teammate reviews and approves.
+A pull request in [GitHub](github.md) is a change to the code that a teammate reviews and approves.
+
+In the [change lineage](change-lineage.md), a pull request implements a [Linear issue](linear-issues.md), in full or in part, and is made of one or several [commits](github-commits.md).
 
 ## Pull requests per issue
 
@@ -25,6 +27,16 @@ Keep the description short. It holds, in this order:
 A pull request needs the approval of someone other than its author before it merges; GitHub enforces this through branch protection. The approver is typically a member of the author's [team](teams.md). The team owns the change, not only its author, and review promotes learning across the team.
 
 A team member with admin permissions can merge without approval. We avoid it as much as possible and keep it for minor changes.
+
+We give reviews priority. A pull request waiting for a review is blocked, and a blocked change is an easy excuse to start something else, which increases the [work in progress](work-in-progress.md). This is about priority, not about rushing the review.
+
+## Continuous delivery
+
+We practise continuous delivery: merging a pull request typically releases the change to production, with no manual step. Our repositories usually have [three GitHub Actions](https://github.com/invopop/popapp/tree/main/.github/workflows) for it:
+
+- **Lint.** Runs on every pull request, to catch problems before the review.
+- **Test.** Runs on every pull request, for the same reason.
+- **Release.** Runs when a pull request is merged to `main`, and releases the change. It also builds the [releases to staging](path-to-production.md#check-it-in-staging).
 
 ---
 

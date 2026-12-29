@@ -1,6 +1,8 @@
 # Commits
 
-A commit is the smallest unit of the [change lineage](change-lineage.md) and belongs to a [pull request](github-pull-requests.md) in [GitHub](github.md).
+A commit in [GitHub](github.md) is the smallest unit of change to the code.
+
+It is the bottom level of the [change lineage](change-lineage.md), and belongs to a [pull request](github-pull-requests.md).
 
 ## Cohesion
 

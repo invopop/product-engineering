@@ -36,8 +36,9 @@ Each page covers one concept and links to related pages. The table of contents b
 
 - [Context over rules](context-over-rules.md)
 - [Change lineage](change-lineage.md)
-- [Work in progress](work-in-progress.md)
 - [Observable behaviour](observable-behaviour.md)
+- [Path to production](path-to-production.md)
+- [Work in progress](work-in-progress.md)
 - [Customer interest](customer-interest.md)
 
 ## How this handbook works

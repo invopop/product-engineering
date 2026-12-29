@@ -56,7 +56,7 @@ REVIEWED = {
     "https://linear.app/invopop/initiative/ask-cd57f6876597",
     "https://linear.app/invopop/initiative/admin-56d4092677ad",
     "https://linear.app/invopop/initiative/billing-b3079b0cfd81",
-    "https://app.notion.com/p/b8a24cc1c9cd4757a085fc0ebf3bbc3a",
+    "https://app.notion.com/p/0ad1d845c0024f12ba3bfcc37c05e94a",
 }
 
 

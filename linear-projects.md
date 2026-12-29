@@ -1,6 +1,8 @@
 # Linear projects
 
-A project in [Linear](linear.md) is a defined scope within an [initiative](linear-initiatives.md), and the unit we plan and prioritise. Initiatives exist to keep projects organised, and [issues](linear-issues.md) are the changes a project is delivered in.
+A project in [Linear](linear.md) is a defined scope of work, and the unit we plan and prioritise.
+
+In the [change lineage](change-lineage.md), a project sits between its [initiative](linear-initiatives.md), which exists to keep projects organised, and the [issues](linear-issues.md) it is delivered in.
 
 ## What qualifies as a project
 
@@ -21,12 +23,13 @@ Anything else goes to the small batch project. A change that relates to no initi
 ## Fields
 
 - **Name.** A country's launch project is named `<Country>: Launch`. When the country has more than one launch, add its scope: `Croatia: Launch B2B`. The small batch project has its own [name](linear-small-batch-projects.md#how-it-differs-from-other-projects).
+- **Description.** It may follow the [POP format](https://app.notion.com/p/0ad1d845c0024f12ba3bfcc37c05e94a), though not every project justifies it.
 - **Target date.** When we deliver. A roadmap project carries the quarter it is due in; a project that is a commitment to a customer carries the date we committed to. A project that comes up unplanned during the quarter will have none.
 - **Customers.** A country's launch project holds [customer interest](customer-interest.md) in that country, as customer requests.
 - **Milestones.** We add milestones only to complex projects, where one target date is not enough.
 - **Lead team.** Ideally a single [team](teams.md) owns the project, so that knowledge and ownership stay within clear boundaries.
 - **Lead.** Unlike an initiative, a project has a lead: the person responsible for it.
-- **Resources.** The project's POP doc (the Problem, Opinion, Proposal document in the [Projects](https://app.notion.com/p/b8a24cc1c9cd4757a085fc0ebf3bbc3a) database in Notion), and for a region project its page in the [regulations knowledge base](https://github.com/invopop/regulations-kb).
+- **Resources.** Optionally, a link to a document in the POP format, when it lives outside the description. For a region project, its page in the [regulations knowledge base](https://github.com/invopop/regulations-kb).
 - **Labels.** `Small batch` is the only label with an [agreed meaning](linear-small-batch-projects.md#how-it-differs-from-other-projects).
 
 ## Status

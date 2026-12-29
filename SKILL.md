@@ -1,6 +1,6 @@
 ---
 name: product-engineering
-description: How Invopop's Product Engineering team works, from its handbook. Load before doing or advising on any Invopop product management or engineering task the handbook covers, even when the user doesn't mention the handbook - creating or updating a Linear initiative, project or issue; deciding whether something belongs in Linear or its backlog; opening or describing a pull request; writing a commit; choosing statuses, labels, target dates or leads; recording customer interest, demand or a request for a country; planning a sprint or the roadmap; preparing the Weekly; judging work in progress; linking Pylon to Linear; or answering "how do we do X?" about teams, rituals, tools and practices.
+description: How Invopop's Product Engineering team works, from its handbook. Load before doing or advising on any Invopop product management or engineering task the handbook covers, even when the user doesn't mention the handbook - creating or updating a Linear initiative, project or issue; deciding whether something belongs in Linear or its backlog; starting a feature or a fix; testing it, trying it in staging or releasing it; opening, describing or reviewing a pull request; writing a commit; choosing statuses, labels, target dates or leads; recording customer interest, demand or a request for a country; planning a sprint or the roadmap; preparing the Weekly; judging work in progress; linking Pylon to Linear; or answering "how do we do X?" about teams, rituals, tools and practices.
 ---
 
 # Product Engineering Handbook
@@ -42,11 +42,11 @@ Some topics are not covered at all. When the handbook has no answer, say so and 
 
 - `linear.md`: what we track in Linear and at which levels, and what goes into Linear: only work we intend to do, with one exception. Start here for any Linear task, then read the page for the level.
 - `linear-initiatives.md`: what qualifies as an initiative, its status, the `Stage` label, lead team, how a region's initiative is named, and why it has no owner or target date. Read before creating or updating an initiative.
-- `linear-projects.md`: what a project is, when a change gets its own project or goes to the small batch project, fields (name, target date, customers, milestones, lead, resources, labels) and statuses. Read before creating or updating a project, or deciding where an issue belongs.
+- `linear-projects.md`: what a project is, when a change gets its own project or goes to the small batch project, fields (name, description, target date, customers, milestones, lead, resources, labels) and statuses. Read before creating or updating a project, or deciding where an issue belongs.
 - `linear-small-batch-projects.md`: the initiative's open-ended project for changes too small for their own project: when it is created, what goes in it, how it differs from other projects. Read before putting a minor change in Linear.
 - `linear-issues.md`: what an issue is, who decides its scope, what the description holds, and issues from customer support. Read before creating or updating an issue.
-- `github.md`: the cohesion principle that pull requests and commits share. Start here for any GitHub task.
-- `github-pull-requests.md`: pull requests per issue, what the description holds and in what order, how to reference the Linear issue, approval. Read before opening or describing a pull request.
+- `github.md`: what we keep in GitHub, and the cohesion principle that pull requests and commits share. Start here for any GitHub task.
+- `github-pull-requests.md`: pull requests per issue, what the description holds and in what order, how to reference the Linear issue, approval and the priority of reviews, and continuous delivery (the lint, test and release actions). Read before opening, describing or reviewing a pull request.
 - `github-commits.md`: how commits are grouped and how the message is written. Read before committing or rewriting a branch.
 - `pylon.md`: customer support; which support requests go into Linear and which are discussed internally instead, and how to create and link a Linear issue for one. Read before putting anything from a support request into Linear.
 
@@ -54,6 +54,7 @@ Some topics are not covered at all. When the handbook has no answer, say so and 
 
 - `context-over-rules.md`: why we keep rules to a minimum and work from guidelines, shared context and judgement.
 - `change-lineage.md`: commit, pull request, issue, project, initiative; how every change traces up, and when one may be left orphan. Read whenever you create something at one level and have to attach it to the level above.
-- `work-in-progress.md`: what counts as in progress at each level and why we watch it. Read when reporting on or reasoning about workload.
 - `observable-behaviour.md`: the three kinds of change a pull request can make to what users observe. Read before describing or reviewing a pull request.
+- `path-to-production.md`: the route a change takes from a problem to production: understanding the problem, which decisions stay with a person rather than an AI agent, tests and test data, staging with `mage release`, demos, and the release. Read before starting a feature or a fix, or when trying one in staging.
+- `work-in-progress.md`: what counts as in progress at each level, and why we watch it and keep it low. Read when reporting on or reasoning about workload.
 - `customer-interest.md`: recording a customer's interest in a country we don't support yet as a customer request on its launch project, and what to create when the country has no initiative. Read when a customer asks for a country we don't support yet.
