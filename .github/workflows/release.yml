@@ -1,0 +1,40 @@
+name: Release
+
+# Builds the product-engineering skill and attaches the zip to a GitHub release
+# whenever what it ships changes on main. Uploading it to Claude stays manual.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "*.md"
+      - "!README.md"
+      - "!CLAUDE.md"
+      - "!log.md"
+      - "scripts/package.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: release
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check the wiki
+        run: python3 scripts/check.py
+      - name: Package the skill
+        run: python3 scripts/package.py
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="v${{ github.run_number }}"
+          gh release create "$tag" dist/product-engineering.zip \
+            --target "$GITHUB_SHA" \
+            --title "Product Engineering skill $tag" \
+            --notes "To publish it, upload \`product-engineering.zip\` in Claude's skill settings." \
+            --latest

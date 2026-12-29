@@ -58,7 +58,7 @@ Open this repo in Claude Code and use its commands, or ask Claude for any of the
 - **`/lint`** is the periodic health check of the whole wiki: structure, prose, consistency, links. Run it after a few ingests.
 - **`/retro`** improves the system itself. It reviews recent sessions for places where someone had to correct the agent, and changes `CLAUDE.md`, the commands or the reviewers so the correction isn't needed again.
 - **Small fixes**, such as a typo or a broken link, can be made directly, by hand or by asking Claude. Then run `python3 scripts/check.py`, or ask Claude to run the checks.
-- **Publishing the skill.** Ask Claude to package it, or run `python3 scripts/package.py`, then upload the resulting `dist/product-engineering.zip` in Claude's skill settings, so agents get the current version of the handbook.
+- **Publishing the skill.** When a change to the pages or to `SKILL.md` reaches `main`, a GitHub workflow packages the skill and attaches it to a new release. Download `product-engineering.zip` from the [latest release](https://github.com/invopop/product-engineering/releases/latest) and upload it in Claude's skill settings, so agents get the current version of the handbook.
 
 ---
 

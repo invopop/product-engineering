@@ -31,6 +31,7 @@ Keep the practice and drop the detail: "a commitment to a customer", not which o
 - `scripts/sessions.py` — lists and renders the Claude Code sessions of this repo, for `/retro`.
 - `SKILL.md` — the `product-engineering` skill, which ships the wiki to agents. Its map summarises each index page; keep it true.
 - `scripts/package.py` — zips `SKILL.md` and the pages into `dist/product-engineering.zip`, the file to upload as a skill.
+- `.github/workflows/release.yml` — on a push to `main` that changes what the skill ships, runs the checks and the packaging and attaches the zip to a new GitHub release. Uploading it to Claude is manual.
 - `.claude/skills/` — the `/ingest`, `/lint` and `/retro` workflows.
 - `.claude/agents/` — reviewer subagents used by those workflows.
 
