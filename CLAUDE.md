@@ -89,7 +89,7 @@ One commit per ingest or lint pass. Reviewers diff against `HEAD`, so start each
 - Practices come with their reason, and the reason is the mechanism, not an authority: say what happens, not that a methodology says so. The reason is what lets the reader judge whether the practice fits their case; a practice without one can only be obeyed or ignored. Define a term by what it means for us, not by its textbook definition.
 - The wiki says how we use a tool, not what the tool is. When a page refers to a third-party tool's built-in concept (a Linear status, a GitHub feature), name it and don't re-explain it.
 - Text that appears literally in a tool goes in `code`: a status, a label, a field, a button, a view, or something you type. The tool's concepts (initiative, project, customer request) and the names of teams and initiatives stay in plain text. A list that defines values or fields has each name in bold as its lead-in instead.
-- Links go to other pages of the wiki by default. Don't link a tool's website or documentation.
+- Links go to other pages of the wiki by default. The one link to a tool's website is on the tool's own page, where its first mention links to the landing page (`linear.md` to Linear's). Don't link a tool's documentation.
 
 ## Language
 

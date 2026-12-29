@@ -17,7 +17,7 @@ Check:
 5. Consistency across pages. A summary in an overview that contradicts or lags behind the detail page. One concept under two names. Two pages explaining the same thing (quote both).
 6. Slop. Text that sounds right and says nothing: generic advice that could sit in any company's handbook, lists of three adjectives, a first sentence that restates the heading, a paragraph the reader could skip without losing anything.
 7. Transcript residue. Prose that reads like the brief being spoken: the speaker's order, their phrasing, their hedges, a definition that circles instead of landing. Compare with the brief when the caller gives its path. Propose the distilled sentence.
-8. Tool built-ins. A third-party concept (a Linear status, a GitHub feature) explained instead of just named, or linked to the tool's website or documentation.
+8. Tool built-ins. A third-party concept (a Linear status, a GitHub feature) explained instead of just named, or linked to the tool's website or documentation (the first mention on the tool's own page does link to its landing page).
 9. Length. A page over ~1000 words, or an overview over ~600: say what to cut or move.
 
 Report as a list, most important first. Each item names the file, quotes the text and proposes the fix (rewrite the sentence if it is short). Say "No editorial issues" if clean. Do not edit files. Do not judge structure or factual accuracy; other reviewers do that.

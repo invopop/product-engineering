@@ -1,6 +1,6 @@
 # Linear
 
-Linear is the tool where Product Engineering plans and tracks its work, from the broad areas of the platform down to each unit of work. It holds the top three levels of the [change lineage](change-lineage.md).
+[Linear](https://linear.app) is the tool where Product Engineering plans and tracks its work, from the broad areas of the platform down to each unit of work. It holds the top three levels of the [change lineage](change-lineage.md).
 
 ## What we track
 

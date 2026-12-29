@@ -1,10 +1,10 @@
 # GitHub
 
-We keep the bottom two levels of the [change lineage](change-lineage.md) in GitHub: [pull requests](github-pull-requests.md) and [commits](github-commits.md).
+[GitHub](https://github.com) is the tool where Product Engineering keeps its code and reviews the changes to it. It holds the bottom two levels of the [change lineage](change-lineage.md): [pull requests](github-pull-requests.md) and [commits](github-commits.md).
 
 ## Cohesion principle
 
-We design pull requests and commits to make the work easier for the reviewer, and for a future agent looking at the changes in a branch. So both ideally follow one cohesion principle: each groups changes that belong together. They are not the history of how the work was developed, and none undoes what an earlier one did.
+We design pull requests and commits to make the work easier for the reviewer, and for a future agent looking at the changes in a branch. So both ideally follow one cohesion principle: each groups changes that belong together. They are not the history of how the work was developed.
 
 ## Pull requests
 

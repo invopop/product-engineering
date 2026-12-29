@@ -1,6 +1,6 @@
 # Pylon
 
-Pylon is our customer support tracker: the single interface to all our support channels, such as email, Slack and the support widget in the Console. Every support request that reaches us through any of them becomes a Pylon issue.
+[Pylon](https://usepylon.com) is our customer support tracker: the single interface to all our support channels, such as email, Slack and the support widget in the Console. Every support request that reaches us through any of them becomes a Pylon issue.
 
 ## Requests that lead to work
 
