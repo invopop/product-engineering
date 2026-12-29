@@ -57,7 +57,7 @@ Open this repo in Claude Code and use its commands, or ask Claude for any of the
 - **`/ingest`** adds knowledge. Give it a brief: spoken notes, a document, a Slack thread. It plans the changes with you, asks about anything unclear, writes the pages, has them reviewed and leaves the diff for you to accept.
 - **`/lint`** is the periodic health check of the whole wiki: structure, prose, consistency, links. Run it after a few ingests.
 - **`/retro`** improves the system itself. It reviews recent sessions for places where someone had to correct the agent, and changes `CLAUDE.md`, the commands or the reviewers so the correction isn't needed again.
-- **Small fixes**, such as a typo or a broken link, can be made directly, by hand or by asking Claude. Then run `python3 scripts/check.py`, or ask Claude to run the checks. This repo is public: the checks catch credentials, email addresses and links into private tools, but not the name of a customer or a colleague, so read your diff for what `CLAUDE.md` lists under "What stays out".
+- **Small fixes**, such as a typo or a broken link, can be made directly, by hand or by asking Claude. Then run `python3 scripts/check.py`, or ask Claude to run the checks.
 - **Publishing the skill.** Ask Claude to package it, or run `python3 scripts/package.py`, then upload the resulting `dist/product-engineering.zip` in Claude's skill settings, so agents get the current version of the handbook.
 
 ---
